@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+joblib
+
+# Libraries your model needs to run
+torch
+pytorch-lightning
+pytorch-tabnet
